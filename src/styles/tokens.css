@@ -1,0 +1,113 @@
+:root {
+  /* Luxury stationery base palette (ivory, wine-charcoal, antique gold) */
+  --ink: #2a0b16;
+  --velvet: #1c0712;
+  --pearl: #fbf7f2;
+  --blush: #fff2f5;
+  --white: #ffffff;
+  --mist: #eadcc6;
+  --gold: #c9a46a;
+  --gold-deep: #8a6327;
+  --muted: #68525a;
+
+  /* Jewel-toned occasion accents */
+  --kesari: #c46e08;
+  --sindoor: #7a0f2e;
+  --jamuni: #5d1d60;
+  --gulabi: #c42a5e;
+  --morpinchh: #006a70;
+
+  /* Default active occasion: Wedding (Royal Burgundy / Sindoor) */
+  --accent: #7a0f2e;
+  --accent-contrast: #ffffff;
+  --accent-soft: #fdf0f3;
+  --accent-deep: #5c0a24;
+  --accent-gradient: linear-gradient(95deg, #d93b67 0%, #9e143b 52%, #7a0f2e 100%);
+
+  /* Motion tokens */
+  --ease-rangat: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-hover: 220ms;
+  --duration-reveal: 650ms;
+  --duration-swatch: 700ms;
+
+  /* Layout */
+  --container-max: 1200px;
+}
+
+[data-occasion="birthday"] {
+  --accent: #c46e08;
+  --accent-contrast: #ffffff;
+  --accent-soft: #fff5e6;
+  --accent-deep: #9a5200;
+  --accent-gradient: linear-gradient(95deg, #e28b17 0%, #c46e08 55%, #9a5200 100%);
+}
+
+[data-occasion="wedding"] {
+  --accent: #7a0f2e;
+  --accent-contrast: #ffffff;
+  --accent-soft: #fdf0f3;
+  --accent-deep: #5c0a24;
+  --accent-gradient: linear-gradient(95deg, #d93b67 0%, #9e143b 52%, #7a0f2e 100%);
+}
+
+[data-occasion="anniversary"] {
+  --accent: #5d1d60;
+  --accent-contrast: #ffffff;
+  --accent-soft: #f7eff8;
+  --accent-deep: #441247;
+  --accent-gradient: linear-gradient(95deg, #913696 0%, #6e2171 52%, #441247 100%);
+}
+
+[data-occasion="love"] {
+  --accent: #c42a5e;
+  --accent-contrast: #ffffff;
+  --accent-soft: #fff1f5;
+  --accent-deep: #9e1b48;
+  --accent-gradient: linear-gradient(95deg, #eb507b 0%, #c42a5e 55%, #9e1b48 100%);
+}
+
+[data-occasion="surprise"] {
+  --accent: #006a70;
+  --accent-contrast: #ffffff;
+  --accent-soft: #ecf7f7;
+  --accent-deep: #004e52;
+  --accent-gradient: linear-gradient(95deg, #0e969e 0%, #006a70 55%, #004e52 100%);
+}
+
+@theme inline {
+  /* Brand base colours */
+  --color-ink: var(--ink);
+  --color-velvet: var(--velvet);
+  --color-pearl: var(--pearl);
+  --color-blush: var(--blush);
+  --color-white: var(--white);
+  --color-mist: var(--mist);
+  --color-gold: var(--gold);
+  --color-gold-deep: var(--gold-deep);
+  --color-muted: var(--muted);
+
+  /* Named occasion colours */
+  --color-kesari: var(--kesari);
+  --color-sindoor: var(--sindoor);
+  --color-jamuni: var(--jamuni);
+  --color-gulabi: var(--gulabi);
+  --color-morpinchh: var(--morpinchh);
+
+  /* Active themed accent */
+  --color-accent: var(--accent);
+  --color-accent-contrast: var(--accent-contrast);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-deep: var(--accent-deep);
+
+  /* Typography */
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-script: var(--font-great-vibes), cursive;
+  --font-sans: var(--font-dm-sans), Arial, Helvetica, sans-serif;
+  --font-gu: var(--font-noto-serif-gujarati), "Noto Serif Gujarati", Georgia, serif;
+
+  /* Motion */
+  --ease-rangat: var(--ease-rangat);
+
+  /* Container */
+  --container-rangat: 1200px;
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="surprise celebration artwork">
+  <rect width="800" height="1000" fill="#E5F4F5"/>
+  <circle cx="400" cy="430" r="290" fill="#007A80" opacity="0.16"/>
+  <circle cx="400" cy="430" r="205" fill="#007A80" opacity="0.28"/>
+  <g transform="translate(400 430)">
+    <ellipse cy="-120" rx="52" ry="118" fill="#007A80"/>
+    <ellipse cy="-120" rx="52" ry="118" fill="#005E63" transform="rotate(72)"/>
+    <ellipse cy="-120" rx="52" ry="118" fill="#F2920C" transform="rotate(144)"/>
+    <ellipse cy="-120" rx="52" ry="118" fill="#007A80" opacity="0.88" transform="rotate(216)"/>
+    <ellipse cy="-120" rx="52" ry="118" fill="#191338" opacity="0.82" transform="rotate(288)"/>
+    <circle r="34" fill="#FFFFFF"/>
+    <circle r="14" fill="#007A80"/>
+  </g>
+  <rect x="72" y="790" width="656" height="128" rx="36" fill="#FFFFFF" opacity="0.92"/>
+  <rect x="116" y="832" width="180" height="14" rx="7" fill="#007A80"/>
+  <rect x="116" y="864" width="380" height="12" rx="6" fill="#191338" opacity="0.16"/>
+  <circle cx="660" cy="854" r="24" fill="#F2920C" opacity="0.85"/>
+</svg>

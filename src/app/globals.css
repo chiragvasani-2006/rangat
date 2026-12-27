@@ -1,0 +1,196 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+html {
+  background-color: var(--pearl);
+  color: var(--ink);
+  color-scheme: light;
+  accent-color: var(--accent);
+}
+
+body {
+  background-color: var(--pearl);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+.font-script {
+  font-family: var(--font-script);
+  letter-spacing: 0;
+}
+
+.font-gu {
+  font-family: var(--font-gu);
+  letter-spacing: 0;
+}
+
+::selection {
+  background-color: #f1e2c8;
+  color: #2a0b16;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.rangat-focus-light:focus-visible {
+  outline: 2px solid #fbeee6;
+  outline-offset: 2px;
+}
+
+.rangat-theme-transition {
+  transition-property: background-color, border-color, color;
+  transition-duration: var(--duration-hover);
+  transition-timing-function: var(--ease-rangat);
+}
+
+.rangat-input:user-invalid {
+  border-color: var(--sindoor);
+}
+
+.rangat-input:user-invalid:focus-visible {
+  outline-color: var(--sindoor);
+}
+
+/* Luxury ivory stationery diamond lattice + warm linen texture */
+.rangat-stationery {
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(255, 255, 255, 0.85), transparent 46%),
+    url("data:image/svg+xml,%3Csvg width='56' height='56' viewBox='0 0 56 56' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M28 0 L56 28 L28 56 L0 28 Z' fill='none' stroke='%23b8893b' stroke-opacity='0.11' stroke-width='1'/%3E%3Ccircle cx='28' cy='28' r='1.4' fill='%23b8893b' fill-opacity='0.18'/%3E%3C/svg%3E");
+}
+
+.rangat-velvet {
+  background: radial-gradient(
+    120% 85% at 50% 0%,
+    #3a0d24 0%,
+    #1c0712 56%,
+    #12040b 100%
+  );
+}
+
+.rangat-velvet-grid {
+  background-image:
+    radial-gradient(rgba(201, 164, 106, 0.14) 1px, transparent 1px),
+    radial-gradient(120% 85% at 50% 0%, #3a0d24 0%, #1c0712 58%, #12040b 100%);
+  background-size: 28px 28px, 100% 100%;
+}
+
+.rangat-dot-grid {
+  background-image: radial-gradient(rgba(138, 99, 39, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.rangat-glass {
+  background: rgba(255, 253, 251, 0.84);
+  backdrop-filter: blur(14px);
+}
+
+.rangat-btn-gradient {
+  background-image: var(--accent-gradient);
+  box-shadow: 0 14px 30px -12px rgba(122, 15, 46, 0.55);
+}
+
+.rangat-shimmer-top {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(201, 164, 106, 0.65),
+    transparent
+  );
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @keyframes rangat-float-slow {
+    0%, 100% {
+      transform: translate3d(0, 0, 0);
+    }
+    50% {
+      transform: translate3d(0, -10px, 0);
+    }
+  }
+
+  @keyframes rangat-float-alt {
+    0%, 100% {
+      transform: translate3d(0, 0, 0) rotate(0deg);
+    }
+    50% {
+      transform: translate3d(0, 9px, 0) rotate(3deg);
+    }
+  }
+
+  @keyframes rangat-glow-pulse {
+    0%, 100% {
+      box-shadow: 0 0 0 0 rgba(201, 164, 106, 0.25);
+    }
+    50% {
+      box-shadow: 0 0 28px 4px rgba(201, 164, 106, 0.35);
+    }
+  }
+
+  @keyframes rangat-lantern-rise {
+    0% {
+      transform: translate3d(0, 24px, 0) scale(0.92);
+      opacity: 0;
+    }
+    15% {
+      opacity: 0.72;
+    }
+    85% {
+      opacity: 0.55;
+    }
+    100% {
+      transform: translate3d(18px, -160px, 0) scale(1.06);
+      opacity: 0;
+    }
+  }
+
+  .rangat-float-slow {
+    animation: rangat-float-slow 5.6s ease-in-out infinite;
+  }
+
+  .rangat-float-alt {
+    animation: rangat-float-alt 6.8s ease-in-out infinite;
+  }
+
+  .rangat-glow-pulse {
+    animation: rangat-glow-pulse 3.6s ease-in-out infinite;
+  }
+
+  .rangat-lantern {
+    animation: rangat-lantern-rise 12s linear infinite;
+  }
+}
+
+@media (pointer: fine) and (hover: hover) and (prefers-reduced-motion: no-preference) {
+  html[data-custom-cursor="on"] body,
+  html[data-custom-cursor="on"] a,
+  html[data-custom-cursor="on"] button,
+  html[data-custom-cursor="on"] [role="button"],
+  html[data-custom-cursor="on"] [role="radio"] {
+    cursor: none;
+  }
+
+  html[data-custom-cursor="on"] input,
+  html[data-custom-cursor="on"] textarea,
+  html[data-custom-cursor="on"] select,
+  html[data-custom-cursor="on"] [contenteditable="true"],
+  html[data-custom-cursor="on"] [data-cursor="text"] {
+    cursor: text;
+  }
+}

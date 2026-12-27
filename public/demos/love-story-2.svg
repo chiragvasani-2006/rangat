@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Monsoon Walks">
+  <rect width="800" height="800" fill="#E2457A"/>
+  <path d="M160 800 V380 A240 240 0 0 1 640 380 V800 Z" fill="#FDECF2"/>
+  <circle cx="400" cy="360" r="110" fill="#6E2171"/>
+  <circle cx="400" cy="360" r="56" fill="#FFFFFF" opacity="0.92"/>
+  <path d="M160 600 Q400 500 640 600 V800 H160 Z" fill="#191338" opacity="0.14"/>
+  <circle cx="240" cy="180" r="16" fill="#FFFFFF" opacity="0.5"/>
+  <circle cx="585" cy="150" r="10" fill="#FFFFFF" opacity="0.65"/>
+</svg>
